@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\B\u00E0i t\u1EADp\\BTTKForm\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{64E288B7-C44F-41C2-A463-C4A7B86D896A}|B\u00E0i t\u1EADp 4\\B\u00E0i t\u1EADp 4.csproj|d:\\b\u00E0i t\u1EADp\\bttkform\\b\u00E0i t\u1EADp 4\\frmbai3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E288B7-C44F-41C2-A463-C4A7B86D896A}|B\u00E0i t\u1EADp 4\\B\u00E0i t\u1EADp 4.csproj|solutionrelative:b\u00E0i t\u1EADp 4\\frmbai3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E288B7-C44F-41C2-A463-C4A7B86D896A}|B\u00E0i t\u1EADp 4\\B\u00E0i t\u1EADp 4.csproj|d:\\b\u00E0i t\u1EADp\\bttkform\\b\u00E0i t\u1EADp 4\\frmbai3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64E288B7-C44F-41C2-A463-C4A7B86D896A}|B\u00E0i t\u1EADp 4\\B\u00E0i t\u1EADp 4.csproj|solutionrelative:b\u00E0i t\u1EADp 4\\frmbai3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E288B7-C44F-41C2-A463-C4A7B86D896A}|B\u00E0i t\u1EADp 4\\B\u00E0i t\u1EADp 4.csproj|d:\\b\u00E0i t\u1EADp\\bttkform\\b\u00E0i t\u1EADp 4\\frmbai3.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E288B7-C44F-41C2-A463-C4A7B86D896A}|B\u00E0i t\u1EADp 4\\B\u00E0i t\u1EADp 4.csproj|solutionrelative:b\u00E0i t\u1EADp 4\\frmbai3.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E288B7-C44F-41C2-A463-C4A7B86D896A}|B\u00E0i t\u1EADp 4\\B\u00E0i t\u1EADp 4.csproj|d:\\b\u00E0i t\u1EADp\\bttkform\\b\u00E0i t\u1EADp 4\\frmchinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64E288B7-C44F-41C2-A463-C4A7B86D896A}|B\u00E0i t\u1EADp 4\\B\u00E0i t\u1EADp 4.csproj|solutionrelative:b\u00E0i t\u1EADp 4\\frmchinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E288B7-C44F-41C2-A463-C4A7B86D896A}|B\u00E0i t\u1EADp 4\\B\u00E0i t\u1EADp 4.csproj|d:\\b\u00E0i t\u1EADp\\bttkform\\b\u00E0i t\u1EADp 4\\frmchinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E288B7-C44F-41C2-A463-C4A7B86D896A}|B\u00E0i t\u1EADp 4\\B\u00E0i t\u1EADp 4.csproj|solutionrelative:b\u00E0i t\u1EADp 4\\frmchinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmBai3.Designer.cs",
+              "DocumentMoniker": "D:\\B\u00E0i t\u1EADp\\BTTKForm\\B\u00E0i t\u1EADp 4\\frmBai3.Designer.cs",
+              "RelativeDocumentMoniker": "B\u00E0i t\u1EADp 4\\frmBai3.Designer.cs",
+              "ToolTip": "D:\\B\u00E0i t\u1EADp\\BTTKForm\\B\u00E0i t\u1EADp 4\\frmBai3.Designer.cs",
+              "RelativeToolTip": "B\u00E0i t\u1EADp 4\\frmBai3.Designer.cs",
+              "ViewState": "AgIAAMcAAAAAAAAAAAASwLwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T04:03:56.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmBai3.cs",
+              "DocumentMoniker": "D:\\B\u00E0i t\u1EADp\\BTTKForm\\B\u00E0i t\u1EADp 4\\frmBai3.cs",
+              "RelativeDocumentMoniker": "B\u00E0i t\u1EADp 4\\frmBai3.cs",
+              "ToolTip": "D:\\B\u00E0i t\u1EADp\\BTTKForm\\B\u00E0i t\u1EADp 4\\frmBai3.cs",
+              "RelativeToolTip": "B\u00E0i t\u1EADp 4\\frmBai3.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAUwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T03:49:54.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmBai3.cs [Design]",
+              "DocumentMoniker": "D:\\B\u00E0i t\u1EADp\\BTTKForm\\B\u00E0i t\u1EADp 4\\frmBai3.cs",
+              "RelativeDocumentMoniker": "B\u00E0i t\u1EADp 4\\frmBai3.cs",
+              "ToolTip": "D:\\B\u00E0i t\u1EADp\\BTTKForm\\B\u00E0i t\u1EADp 4\\frmBai3.cs [Design]",
+              "RelativeToolTip": "B\u00E0i t\u1EADp 4\\frmBai3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T03:45:46.795Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmChinh.cs",
+              "DocumentMoniker": "D:\\B\u00E0i t\u1EADp\\BTTKForm\\B\u00E0i t\u1EADp 4\\frmChinh.cs",
+              "RelativeDocumentMoniker": "B\u00E0i t\u1EADp 4\\frmChinh.cs",
+              "ToolTip": "D:\\B\u00E0i t\u1EADp\\BTTKForm\\B\u00E0i t\u1EADp 4\\frmChinh.cs",
+              "RelativeToolTip": "B\u00E0i t\u1EADp 4\\frmChinh.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAADgvyEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T03:23:16.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmChinh.cs [Design]",
+              "DocumentMoniker": "D:\\B\u00E0i t\u1EADp\\BTTKForm\\B\u00E0i t\u1EADp 4\\frmChinh.cs",
+              "RelativeDocumentMoniker": "B\u00E0i t\u1EADp 4\\frmChinh.cs",
+              "ToolTip": "D:\\B\u00E0i t\u1EADp\\BTTKForm\\B\u00E0i t\u1EADp 4\\frmChinh.cs [Design]",
+              "RelativeToolTip": "B\u00E0i t\u1EADp 4\\frmChinh.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T03:19:15.053Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

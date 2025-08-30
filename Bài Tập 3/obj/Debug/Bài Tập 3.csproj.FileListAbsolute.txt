@@ -1,0 +1,14 @@
+D:\Bài tập\BTTKForm\Bài Tập 3\bin\Debug\Bài Tập 3.exe.config
+D:\Bài tập\BTTKForm\Bài Tập 3\bin\Debug\Bài Tập 3.exe
+D:\Bài tập\BTTKForm\Bài Tập 3\bin\Debug\Bài Tập 3.pdb
+D:\Bài tập\BTTKForm\Bài Tập 3\obj\Debug\Bài Tập 3.csproj.AssemblyReference.cache
+D:\Bài tập\BTTKForm\Bài Tập 3\obj\Debug\Bài_Tập_3.frmBai1.resources
+D:\Bài tập\BTTKForm\Bài Tập 3\obj\Debug\Bài_Tập_3.frmChinh.resources
+D:\Bài tập\BTTKForm\Bài Tập 3\obj\Debug\Bài_Tập_3.Properties.Resources.resources
+D:\Bài tập\BTTKForm\Bài Tập 3\obj\Debug\Bài Tập 3.csproj.GenerateResource.cache
+D:\Bài tập\BTTKForm\Bài Tập 3\obj\Debug\Bài Tập 3.csproj.CoreCompileInputs.cache
+D:\Bài tập\BTTKForm\Bài Tập 3\obj\Debug\Bài Tập 3.exe
+D:\Bài tập\BTTKForm\Bài Tập 3\obj\Debug\Bài Tập 3.pdb
+D:\Bài tập\BTTKForm\Bài Tập 3\obj\Debug\Bài Tập 3.exe.config
+D:\Bài tập\BTTKForm\Bài Tập 3\obj\Debug\Bài_Tập_3.frmBai2.resources
+D:\Bài tập\BTTKForm\Bài Tập 3\obj\Debug\Bài_Tập_3.frmBai3.resources

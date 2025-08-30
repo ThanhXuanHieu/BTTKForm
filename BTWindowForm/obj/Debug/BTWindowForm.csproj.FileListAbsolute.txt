@@ -1,0 +1,14 @@
+D:\Bài tập\BTTKForm\BTWindowForm\bin\Debug\BTWindowForm.exe.config
+D:\Bài tập\BTTKForm\BTWindowForm\bin\Debug\BTWindowForm.exe
+D:\Bài tập\BTTKForm\BTWindowForm\bin\Debug\BTWindowForm.pdb
+D:\Bài tập\BTTKForm\BTWindowForm\obj\Debug\BTWindowForm.csproj.AssemblyReference.cache
+D:\Bài tập\BTTKForm\BTWindowForm\obj\Debug\BTWindowForm.frmBai1.resources
+D:\Bài tập\BTTKForm\BTWindowForm\obj\Debug\BTWindowForm.frmChinh.resources
+D:\Bài tập\BTTKForm\BTWindowForm\obj\Debug\BTWindowForm.Properties.Resources.resources
+D:\Bài tập\BTTKForm\BTWindowForm\obj\Debug\BTWindowForm.csproj.GenerateResource.cache
+D:\Bài tập\BTTKForm\BTWindowForm\obj\Debug\BTWindowForm.csproj.CoreCompileInputs.cache
+D:\Bài tập\BTTKForm\BTWindowForm\obj\Debug\BTWindowForm.exe
+D:\Bài tập\BTTKForm\BTWindowForm\obj\Debug\BTWindowForm.pdb
+D:\Bài tập\BTTKForm\BTWindowForm\obj\Debug\BTWindowForm.exe.config
+D:\Bài tập\BTTKForm\BTWindowForm\obj\Debug\BTWindowForm.frmBai2.resources
+D:\Bài tập\BTTKForm\BTWindowForm\obj\Debug\BTWindowForm.frmBai3.resources

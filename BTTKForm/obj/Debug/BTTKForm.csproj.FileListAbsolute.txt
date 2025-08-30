@@ -1,0 +1,15 @@
+D:\Bài tập\BTTKForm\BTTKForm\bin\Debug\BTTKForm.exe.config
+D:\Bài tập\BTTKForm\BTTKForm\bin\Debug\BTTKForm.exe
+D:\Bài tập\BTTKForm\BTTKForm\bin\Debug\BTTKForm.pdb
+D:\Bài tập\BTTKForm\BTTKForm\obj\Debug\BTTKForm.csproj.AssemblyReference.cache
+D:\Bài tập\BTTKForm\BTTKForm\obj\Debug\BTTKForm.frmBai1.resources
+D:\Bài tập\BTTKForm\BTTKForm\obj\Debug\BTTKForm.frmChinh.resources
+D:\Bài tập\BTTKForm\BTTKForm\obj\Debug\BTTKForm.Properties.Resources.resources
+D:\Bài tập\BTTKForm\BTTKForm\obj\Debug\BTTKForm.csproj.GenerateResource.cache
+D:\Bài tập\BTTKForm\BTTKForm\obj\Debug\BTTKForm.csproj.CoreCompileInputs.cache
+D:\Bài tập\BTTKForm\BTTKForm\obj\Debug\BTTKForm.exe
+D:\Bài tập\BTTKForm\BTTKForm\obj\Debug\BTTKForm.pdb
+D:\Bài tập\BTTKForm\BTTKForm\obj\Debug\BTTKForm.exe.config
+D:\Bài tập\BTTKForm\BTTKForm\obj\Debug\BTTKForm.frmBai2.resources
+D:\Bài tập\BTTKForm\BTTKForm\obj\Debug\BTTKForm.frmBai3.resources
+D:\Bài tập\BTTKForm\BTTKForm\obj\Debug\BTTKForm.frmBai4.resources
